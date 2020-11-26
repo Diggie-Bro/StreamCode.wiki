@@ -2,7 +2,7 @@ Welcome to the StreamCode wiki, a collection of information about [the StreamCod
 
 ```
 path := Wiki >> Home
-main := path >> { run wiki.load(path) 
+main := path >> { run wiki.load(path) }
 ```
 
 ## Contributing
