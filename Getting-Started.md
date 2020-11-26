@@ -1,9 +1,13 @@
-Now, let's start to code with **StreamCode**.
+Now, let's start to code with **StreamCode**. In here, you'll get information about `Install`, `Code Structure`, `Hello_world`.
 ```
 main := run input("hello, world");
 ```
 
-# Introduction
+## Introduction
+Welcome to StreamCode! StreamCode is **easy**, **simple**, and **stream-friendly** programming language, and it's open-source.  
+> This guide is for developers, not beginner. 
+
+## Code Structure
 <img src="https://github.com/Diggie-Bro/StreamCode/blob/main/img/CamScanner%2011-25-2020%2022.23_1.jpg?raw=true" width="500"/><br>
 StreamCode's code structure is simple. It consists of Stream and Process. Look at the drawing.<br>
 As compared with *to-do list*, Process is 'to-do', and Stream is sequence of process. 
@@ -12,16 +16,16 @@ As compared with *to-do list*, Process is 'to-do', and Stream is sequence of pro
 This is our basic form of StreamCode. `A` is input process of stream. `B` is filter, and `C` is output process.   
 Stream should include at lease one process. The stream will be run following LTR(Left To Right) rule. 
 
-<hr>
-
+### Stream  
 Main Stream should be only one, and it follows this structure:
 
 `main := stream;`
 
-Simple, right? Also, stream can be split to several stream. It is called "VarStream"looks like this:
+Simple, right? Also, stream can be split to several stream. It is called "VarStream", and looks like this:
 
 `streamname := stream;`
 
 Of course, this stream can be called by main stream as streamname.
 
-**Process** is more simple. It is just codes that perform operation. For example, `A`, `B`, `C` Process's grammar will be developed later. So we will use *Python* as substitute.
+### Process  
+**Process** is more simple. It is just codes that perform operation. For example, `A`, `B`, `C` are all 'Process'. Process's grammar will be developed later. So we will use *Python* as substitute. You can just use code when code's line is one. But if code is multiline, you should write code in `{}` like `{ code }`.
