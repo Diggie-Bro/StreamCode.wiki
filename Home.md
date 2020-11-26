@@ -12,7 +12,7 @@ main := path >> { run wiki.load(path)
 
 ## Articles
 * [Getting Started](https://github.com/Diggie-Bro/StreamCode/wiki/Getting-Started)
-* Using Strong Stream
+* [Using Strong Stream](https://github.com/Diggie-Bro/StreamCode/wiki/Using-Strong-Stream)
 * Process Tour
 * Working with StreamCode
 * Development of StreamCode
