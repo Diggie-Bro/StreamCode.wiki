@@ -22,3 +22,7 @@ main := path >> { run wiki.load(path)
 |user|role|
 |----|----|
 |**RedoC**|StreamCode Development Leader|
+
+## Note
+> - The writer doesn't use English fluently, so maybe there are some typos in this wiki.  
+> Make issue with tag `wiki`.
