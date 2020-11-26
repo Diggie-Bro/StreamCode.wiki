@@ -11,7 +11,7 @@ main := path >> { run wiki.load(path)
 * All contributions are important, so we will contemplate acceptation of your suggestion.
 
 ## Articles
-* Getting Started
+* [Getting Started](https://github.com/Diggie-Bro/StreamCode/wiki/Getting-Started)
 * Using Strong Steam
 * Process Tour
 * Working with StreamCode
