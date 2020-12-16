@@ -20,7 +20,7 @@ def <tag>(<parameter>):
 
 ---
 
-### `A >> [param]->B`
+### `A >> [param]::B`
 Process `A` should return value to pipeline, so you can write `return [value]` on A's perform.   
 Also, Process `B` should load data from pipeline, so you can make parameter in [param] as writing variable name.  
 **Remember, form of `return [value]` should have same type of variables with `[param]`**  
@@ -30,7 +30,7 @@ Also, Process `B` should load data from pipeline, so you can make parameter in [
 { 
     name = run input("What's your name?")
     return name
-} >> name->run print("Hello, " + name)
+} >> name::run print("Hello, " + name)
 ```
 > when you use multiline perform code, you should wrap perform code by '{}'.
 
