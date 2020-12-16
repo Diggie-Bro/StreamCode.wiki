@@ -6,6 +6,18 @@ I_am_tag|I_am_param::I_am_perform
 
   
 > note: return value was deprecated.
+
+### The Structure
+- tag: The name of process
+- parameter: input values of process(function)
+- perform: Working code.
+
+compare with function
+``` python
+def <tag>(<parameter>):
+    <perform>
+```
+
 ---
 
 ### `A >> [param]->B`
