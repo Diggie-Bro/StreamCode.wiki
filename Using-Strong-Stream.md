@@ -1,22 +1,26 @@
 Let's talk about StreamCode's unique stream rule!
 ```
-I_am_tag|I_am_param->I_am_return::I_am_perform
+I_am_tag|I_am_param::I_am_perform
 ```
 <img src="https://github.com/Diggie-Bro/StreamCode/blob/main/img/CamScanner%2011-26-2020%2019.25_1.jpg?raw=true" height="300">
 
+  
+> note: return value was deprecated.
 ---
 
-### `[return]::A >> [param]->B`
-`A` should return value to pipeline, so you can return value in [return] as writing variable name.   
-Also, `B` should load data from pipeline, so you can make parameter in [param] as writing variable name.  
-**Remember, form of `[return]` should correspond with `[param]`**  
+### `A >> [param]->B`
+Process `A` should return value to pipeline, so you can write `return [value]` on A's perform.   
+Also, Process `B` should load data from pipeline, so you can make parameter in [param] as writing variable name.  
+**Remember, form of `return [value]` should have same type of variables with `[param]`**  
 
 > #### example  
 ```
-name::name = run input("What's your name?") >> name->run print("Hello, " + name)
+{ 
+    name = run input("What's your name?")
+    return name
+} >> name->run print("Hello, " + name)
 ```
-> you can also use this form like this:  
-> `[return]::A >> [param]->[return]::B` => this stream return [return].  
+> when you use multiline perform code, you should wrap perform code by '{}'.
 
 ---
 
@@ -29,25 +33,11 @@ It'll work well, but **Remember, this tag doesn't have C's param and return.** Y
 It is very important to StreamCode, because this formation'll be used in **IF and LOOP**  
 
 > #### tip
-> General Form of Process: `[tag]|[param]->[return]::[operation]`  
-> General Form of Stream: `[tag]|[return]::A >> [tag]|[param]->[return]::B >> [tag]|[param]->[return]::C`  
+> General Form of Process: `[tag]|[param]::[operation]`  ( wrap {} if `[operation]` is multiline.
+> General Form of Stream: `[tag]::A >> [tag]|[param]::B >> [tag]|[param]::C`  
 
 ---
 
-#### `[streamname] := [param]->[return]::A >> [param]->[return]::B >> [param]->[return]::C`
+#### `[streamname] := [param]::A >> [param]::B >> [param]::C`
 You can save stream to variable stream. Also you can load that stream in another stream like `A >> [streamname] >> B`.  
-When you save stream to variable, the first process should have `[param]->[return]`, like **function**.
-
-> #### example
-> This is wrong, guess why :D
-> ```
-> hello_name := name->filtered_name::filtered_name = "Hello, " + name >> filtered_name->run print(filtered_name)
-> username::username = run input("What's your name?") >> hello_name
-> ```
-> The answer is "hello_name's parameter doesn't correspond with stream's return variable name"  
-> **Replace 'hello_name' as hello_name's stream.**
-> ```
-> username::username = run input("What's your name?") >> name->filtered_name::filtered_name = "Hello, " + name >> filtered_name->run print(filtered_name)
->```
-> As you can see, this stream has grammar error. So, you should keep in mind that you should check `variable stream`'s
-> parameter correspond with `main stream`'s return value.
+When you save stream to variable, the first process should have `[param]`, like **function**.
