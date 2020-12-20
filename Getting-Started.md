@@ -1,6 +1,6 @@
 Now, let's start to code with **StreamCode**. 
 ```
-main := run input("hello, world");
+main := ("hello, world")=>(print);
 ```
 
 ## Introduction
@@ -38,16 +38,23 @@ Of course, this stream can be called by main stream as streamname.
 Here are some codes will be operated.  
 
 - Hello World (one-process)  
-`main := run print("hello world")`  
+`main := ("hello world")=>(print)`  
 out : `hello world`
 
 - Hello World (multi-process)  
-`main := string::string = "hello world" >> string->run print(string)`  
-(`::` : process return token, `->` : process parameter token, return value and param value should correspond)    
+```
+main := {
+    string = "hello world"
+    return string
+} >> string::(string)=>(print)`  
+(`::` : process parameter token, return value and param value should correspond)    
 out : `hello world`
 
 - Cat  
-`main := in::in = run input() >> in->run print(in)`  
+`main := {
+    in = (input)
+    return in
+} >> in::(in)=>(print)`  
 in : `this is input~~`  
 out : `this is input~~`  
 
