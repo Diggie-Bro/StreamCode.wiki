@@ -2,11 +2,7 @@ Let's talk about StreamCode's unique stream rule!
 ```
 I_am_tag|I_am_param::I_am_perform
 ```
-<img src="https://github.com/Diggie-Bro/StreamCode/blob/main/img/CamScanner%2011-26-2020%2019.25_1.jpg?raw=true" height="300">
-
   
-> note: return value was deprecated.
-
 ### The Structure
 - tag: The name of process
 - parameter: input values of process(function)
