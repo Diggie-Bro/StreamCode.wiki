@@ -28,9 +28,9 @@ Also, Process `B` should load data from pipeline, so you can make parameter in [
 > #### example  
 ```
 { 
-    name = run input("What's your name?")
+    name = ("What's your name?")=>(input)
     return name
-} >> name::run print("Hello, " + name)
+} >> name::("Hello, " + name)=>(print)
 ```
 > when you use multiline perform code, you should wrap perform code by '{}'.
 
