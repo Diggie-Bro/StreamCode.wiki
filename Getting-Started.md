@@ -56,6 +56,7 @@ out : `hello world`
     return in
 } >> in::(in)=>(print)`  
 in : `this is input~~`  
-out : `this is input~~`  
-
-Thank you for reading. Happy hacking :octocat: 
+out : `this is input~~` 
+```
+For more examples, please visit `test` directory for more prototypes
+Thank you for reading. Happy hacking :octocat:
